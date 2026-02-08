@@ -9,6 +9,7 @@ In index view, if readonly and index editable are both set to true, forms will b
 On index view, readonly is supported for all fields with the index editable option (see [Index Edit](index-edit.md)).
 
 On edit view, readonly is supported for:
+- `Backpex.Fields.Boolean`
 - `Backpex.Fields.Date`
 - `Backpex.Fields.DateTime`
 - `Backpex.Fields.Number`
